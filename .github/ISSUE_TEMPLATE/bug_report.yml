@@ -1,0 +1,98 @@
+name: "🐛 Bug report — if the pet is acting kinda quirky"
+description: Report something that doesn't behave the way it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Our little companion broke something? (・・;)
+        Thanks for helping us figure out what happened! Don't worry little one, you don't need to know Python to report a bug.
+
+        **Security or privacy issue?** Stop here if the problem exposes private data, bypasses permissions or allows unauthorized actions. Read our [Security Policy](https://github.com/AndreyFernandes-NP/AIdere/blob/main/SECURITY.md) and report it [privately](https://github.com/AndreyFernandes-NP/AIdere/security/advisories/new).
+
+        For ordinary bugs, see [Contributing](https://github.com/AndreyFernandes-NP/AIdere/blob/main/CONTRIBUTING.md). Everything submitted here is public, remove API keys, private conversations, sensitive screen content from attachments, logs and edit paths if they're kinda sensitive.
+  - type: checkboxes
+    id: before-posting
+    attributes:
+      label: Before we get into it
+      options:
+        - label: I searched existing issues and checked whether this is a known limitation or an unimplemented feature.
+          required: true
+        - label: This is not a security disclosure, and I have removed sensitive information from what I am about to post.
+          required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and how often it happens. An error message is useful if you have one.
+      placeholder: The character stops moving after I switch between two windows... / The companion is truly getting quirky at night...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we reproduce it?
+      description: Give us the shortest steps you can, if it's intermittent, explain what you tried and when it occurs.
+      placeholder: |
+        1. Start Aidere with...
+        2. Open or change...
+        3. Look into...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AIdere version or commit
+      description: A release tag or Git commit if running from source, say unknown if unavailable.
+      placeholder: main @ abc1234 / latest release / release version / unknown
+    validations:
+      required: true
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating system
+      placeholder: OS, version and desktop environment if relevant
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does the problem seem to be?
+      description: Pick the closest area, if you can tell.
+      options:
+        - Character, animations or UI
+        - Agent behavior, memory or conversations
+        - Model provider or voice
+        - Desktop integration or tools
+        - Performance or resource usage
+        - Configuration, installation or documentation
+        - Plugins or character packages
+        - Not sure / Other
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Anything relevant about your setup?
+      description: Python version, provider/model, local or hosted mode, custom plugins, hardware or monitor setup as applicable. No credentials or full configuration dumps, please.
+      placeholder: Default settings / custom setup, relevant versions, etc.
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, screenshots or anything else
+      description: Optional. Paste only relevant, sanitized excerpts or attach a redacted screenshot. For performance issues, include measurements and what the companion was doing if possible.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Even if you haven't figured out why it happens, a reproducible report is already a huge help.

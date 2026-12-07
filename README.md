@@ -9,6 +9,8 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-Primary%20language-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python"></a>
   <img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%20License%201.0.0-green?style=flat" alt="License: PolyForm Noncommercial License 1.0.0">
   <img src="https://img.shields.io/badge/distribution-free-2EA44F?style=flat" alt="Planned free distribution">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-46A546?style=flat" alt="Contributions welcome">
+</a>
 </p>
 
 <!-- Add the offical banner when it's ready right here future me -->

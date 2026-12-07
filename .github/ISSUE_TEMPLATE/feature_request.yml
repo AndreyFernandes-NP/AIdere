@@ -1,0 +1,75 @@
+name: "✨ Feature request — wanna teach the pet something new?"
+description: Suggest a feature, improvement or quality-of-life (qol) change for AIdere.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## So, what are we teaching the pet today? (☆▽☆)
+        We like hearing ideas, even if you have no clue how to implement them. Have a look at the [roadmap](https://github.com/AndreyFernandes-NP/AIdere#roadmap) and [Contributing](https://github.com/AndreyFernandes-NP/AIdere/blob/main/CONTRIBUTING.md) first.
+  - type: checkboxes
+    id: before-posting
+    attributes:
+      label: Before suggesting something new
+      options:
+        - label: I checked the roadmap and searched existing issues for similar ideas.
+          required: true
+        - label: This is not a vulnerability report and contains no sensitive information.
+          required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why would this be useful?
+      description: What problem, limitation or experience made you want this feature? Fun ideas are valid reasons too.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What do you have in mind?
+      description: Describe what the companion or application would do from a user's perspective. A concrete example helps more than a full technical specification.
+    validations:
+      required: true
+  - type: dropdown
+    id: fit
+    attributes:
+      label: Where do you think it belongs?
+      options:
+        - Core companion experience
+        - Optional setting or advanced feature
+        - Plugin, tool or external integration
+        - Character, animation or community content
+        - Documentation or developer experience
+        - Not sure yet
+    validations:
+      required: false
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Anything we should consider?
+      description: Optional. Think about simplicity, performance, additional dependencies, API cost, privacy, permissions or alternatives if relevant. It's okay if you don't know the technical details, it's all about fun!
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: References, mockups or other ideas
+      description: Optional. Link examples or attach any material that gives a hint or a direction for the idea.
+    validations:
+      required: false
+  - type: dropdown
+    id: involvement
+    attributes:
+      label: Would you like to help with this?
+      options:
+        - Just sharing an idea for now
+        - I can help discuss or test it
+        - I'd actually like to try implementing 
+        - I want to be its sole creator!!!
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Opening an idea doesn't guarantee it will be added, but it gives us something to discuss. If you're planning on coding something big, let's agree on an approach before you spend hours on it for nothing. Thanks for helping us make AIdere better! (≧▽≦)
